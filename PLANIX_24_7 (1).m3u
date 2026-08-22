@@ -1,0 +1,55 @@
+#EXTM3U
+#EXTINF:-1 group-title="24/7",Canal 24/7 01
+https://live20.bozztv.com/giatvplayout7/giatv-208870/playlist.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 02
+https://live20.bozztv.com/giatvplayout7/giatv-211465/playlist.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 03
+https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
+#EXTINF:-1 group-title="24/7",Los Simpson Latino 24/7
+http://lbgo.bozztv.com/ssh101/ssh101/simplat/chunks.m3u8
+#EXTINF:-1 group-title="24/7",Los Simpson 24/7
+https://lbgo.bozztv.com/ssh101/ssh101/simptestnews/playlist.m3u8
+#EXTINF:-1 group-title="24/7",Los Simpson Latino 24/7
+https://lbgo.bozztv.com/ssh101/ssh101/simplat/playlist.m3u8
+#EXTINF:-1 group-title="24/7",Dragon Ball 24/7
+https://183.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8
+#EXTINF:-1 group-title="24/7",Mr. Bean 24/7
+https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="24/7",Chespirito 24/7
+https://live20.bozztv.com/giatvplayout7/giatv-211111/playlist.m3u8
+#EXTINF:-1 group-title="24/7",Anime Zone TV
+http://animezonetv.net:81/live_hls/animetest/index.m3u8
+#EXTINF:-1 group-title="24/7",Live Streaming TV 24/7
+https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/chunks.m3u8
+#EXTINF:-1 group-title="24/7",Cartoon Classics 24/7
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="24/7",Dragon Ball Super Latino 24/7
+https://live20.bozztv.com/akamaissh101/ssh101/dbsuperlat/chunks.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 04
+https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 05
+https://live20.bozztv.com/giatvplayout7/giatv-210702/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="24/7",Neo Gogo Play 24/7
+https://183.bozztv.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8
+#EXTINF:-1 group-title="24/7",Dragon Ball 24/7
+https://live20.bozztv.com/giatv/giatv-dball/dball/chunks.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 06
+https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist_1920x1080.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 07
+https://live20.bozztv.com/giatvplayout7/giatv-210075/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="24/7",Los Pitufos 24/7
+https://imps-smrfs.otteravision.com/imps/smrfs/smrfs_720.m3u8
+#EXTINF:-1 group-title="24/7",Los Simpson 24/7
+https://live20.bozztv.com/akamaissh101/ssh101/simptestnews/chunks.m3u8
+#EXTINF:-1 group-title="24/7",Retro Toons 24/7
+https://live20.bozztv.com/akamaissh101/ssh101/retrotoons/chunks.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 08
+https://live20.bozztv.com/giatvplayout7/giatv-208314/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="24/7",Canal 24/7 09
+https://live20.bozztv.com/giatvplayout7/giatv-210703/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="24/7",Online ZYoon TV 24/7
+https://live20.bozztv.com/akamaissh101/ssh101/onlinezyoontv/chunks.m3u8
+#EXTINF:-1 group-title="24/7",IMCU 24/7
+https://lbgo.bozztv.com/ssh101/ssh101/imcu/chunks.m3u8?lb_backend_hint=7
+#EXTINF:-1 group-title="24/7",Canal 24/7 10
+http://avefenixtv.com:8080/live/Rafa2409berri/yBHxTaMwCT/583794.m3u8
